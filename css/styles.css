@@ -1,0 +1,137 @@
+
+:root {
+     font-size: calc(0.875em + 1vw);
+     box-sizing: border-box;
+     --white-faint-color: #fcf9ec;
+     --primary-color: #00105B;
+     --secondary-color: #6061b6;
+     --lighter-color: #c4ffe6;
+}
+/* What does ::before and ::after realy mean? */
+*,
+::before,
+::after{
+     box-sizing: inherit;
+}
+
+header{
+     font-size: 1rem;
+     background-color: var(--white-faint-color);
+     background-image: url(../assets/log-header-css-depth.png);
+     background-repeat: no-repeat;
+     background-position: left;
+     padding: 0.02em;
+     border-radius: 0.2em;
+     text-align: right;
+     margin-bottom: 20px;
+
+}
+.nav li{
+     display: inline-block;
+}
+.dropdown-nav{
+     appearance: none;
+     font-size: 0.7rem;
+     padding: 0.2em;
+     border: none;
+     background-color: var(--white-faint-color);
+     margin: 0.2em;
+     cursor: pointer;
+}
+.nav a{
+     text-decoration: none;
+}
+body{
+     font-size: 1rem;
+     background-color: var(--secondary-color,white);
+     font-family: Arial, Helvetica, sans-serif;
+    
+}
+
+.container{
+     font-size: 1rem;
+     height: 70vmin;
+     width: 90vmin;
+     border-radius: 0.2em;
+     background-color: var(--white-faint-color);
+     margin: auto;
+     overflow: auto;
+    
+}
+.container img{
+     height: 70vmin;
+     width: 90vmin;
+}
+
+/* Columns css: Mastering */
+/* Columns of equal heights designed using flexbox */
+
+
+.column-container{
+     display: flex; 
+}
+.column-main{
+     width: 70%;
+     font-size: 0.75rem;
+     padding: 1.5em;
+     background-color: var(--white-faint-color);
+     border-radius: 0.2em;
+}
+.column-sidebar{
+     width: 30%;   
+     font-size: 0.75rem;
+     margin-left: 1.2em;   
+     background-color: var(--white-faint-color);
+     padding: 1.5em;
+     border-radius: 0.2em;
+}
+
+/* Equal height columns using table and table-cell displays */
+/* .column-wrapper{
+    margin-left: -0.8em;
+    margin-right: -0.8em;
+}
+.column-container{
+     display: table; 
+     width: 100%;
+     border-spacing: 0.8em 0;
+}
+.column-main{
+     display: table-cell;
+     width: 70%;
+     font-size: 0.75rem;
+     padding: 1.5em;
+     background-color: var(--white-faint-color);
+     border-radius: 0.2em;
+}
+.column-sidebar{
+     display: table-cell;
+     width: 30%;   
+     font-size: 0.75rem;   
+     background-color: var(--white-faint-color);
+     padding: 1.5em;
+     border-radius: 0.2em;
+} */
+
+/* Column with different heights: Declared using floats */
+
+/* .column-container{
+     display: block; 
+}
+.column-main{
+     float: left;
+     width: 70%;
+     font-size: 0.75rem;
+     padding: 1.5em;
+     background-color: var(--white-faint-color);
+     border-radius: 0.2em;
+}
+.column-sidebar{
+     float: left;
+     width: calc(30% - 1.5em);
+     margin-left: 1.5em;   
+     font-size: 0.75rem;   
+     background-color: var(--white-faint-color);
+     padding: 1.5em;
+     border-radius: 0.2em;
+}  */
