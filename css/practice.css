@@ -1,0 +1,26 @@
+:root{
+    font-size: calc(0.875em + 1vw);
+    box-sizing: border-box;
+    --dark-color1: #0b132b;
+    --dark-color2: #1c2541;
+    --green-light: #5bc0be;
+    --green-deeper: #2a835f;
+    --grey-font: #f4f0eb;
+
+}
+::before,
+::after{
+    box-sizing: inherit;
+}
+body{
+    background-color: var(--dark-color1);
+}
+.scripted-container{
+    font-size:0.857rem;
+    background-color: var(--green-light);
+    border:1px solid var(--grey-font);
+    color: var(--grey-font);
+    border-radius: 0.2em;
+    padding: .5em;
+    margin: .5em;
+}

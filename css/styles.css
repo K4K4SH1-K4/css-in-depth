@@ -49,13 +49,13 @@ body{
 }
 
 .container{
+     display: flex;
      font-size: 1rem;
-     height: 70vmin;
      width: 90vmin;
      border-radius: 0.2em;
      background-color: var(--white-faint-color);
      margin: auto;
-     overflow: auto;
+    
     
 }
 .container img{
