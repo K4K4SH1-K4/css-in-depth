@@ -1,0 +1,4 @@
+{
+    "js/ts.tsserver.web.projectWideIntellisense.enabled": true,
+    "editor.inlineSuggest.enabled": false
+}

@@ -3,9 +3,9 @@
      font-size: calc(0.875em + 1vw);
      box-sizing: border-box;
      --white-faint-color: #fcf9ec;
-     --primary-color: #00105B;
+     --primary-color: rgb(0, 16, 91);
      --secondary-color: #6061b6;
-     --lighter-color: #c4ffe6;
+     --lighter-color: rgb(196, 255, 230);
 }
 /* What does ::before and ::after realy mean? */
 *,
@@ -16,10 +16,6 @@
 
 header{
      font-size: 1rem;
-     background-color: var(--white-faint-color);
-     background-image: url(../assets/log-header-css-depth.png);
-     background-repeat: no-repeat;
-     background-position: left;
      padding: 0.02em;
      border-radius: 0.2em;
      text-align: right;
@@ -32,9 +28,13 @@ header{
 .dropdown-nav{
      appearance: none;
      font-size: 0.7rem;
-     padding: 0.2em;
+     padding: 0.4em;
      border: none;
-     background-color: var(--white-faint-color);
+     border-radius: .4em;
+     background: rgba(196, 255, 230, 0.6);
+     backdrop-filter: blur(10px) saturate(180%);
+     box-shadow: 8px 8px 15px rgba(0,0,0,0.25);
+     color: var(--secondary-color);
      margin: 0.2em;
      cursor: pointer;
 }
@@ -43,7 +43,12 @@ header{
 }
 body{
      font-size: 1rem;
-     background-color: var(--secondary-color,white);
+     background-image: url(../assets/il_background.png);
+     background-attachment: fixed;
+     background-position: center center;
+     background-repeat: no-repeat;
+     background-size: cover;
+     min-height: 100vh;
      font-family: Arial, Helvetica, sans-serif;
     
 }
@@ -53,8 +58,7 @@ body{
      font-size: 1rem;
      width: 90vmin;
      border-radius: 0.2em;
-     background-color: var(--white-faint-color);
-     margin: auto;
+    
     
     
 }
@@ -74,14 +78,20 @@ body{
      width: 70%;
      font-size: 0.75rem;
      padding: 1.5em;
-     background-color: var(--white-faint-color);
+     color: var(--secondary-color);
+     background: rgba(196, 255, 230, 0.6);
+     backdrop-filter: blur(10px) saturate(180%);
+     border: 1px solid rgba(0, 16, 91, 0.4);
+     
      border-radius: 0.2em;
 }
 .column-sidebar{
      width: 30%;   
      font-size: 0.75rem;
      margin-left: 1.2em;   
-     background-color: var(--white-faint-color);
+     background: rgba(196, 255, 230, 0.6);
+     backdrop-filter: blur(10px) saturate(180%);
+     border: 1px solid rgba(0, 16, 91, 0.4);
      padding: 1.5em;
      border-radius: 0.2em;
 }
