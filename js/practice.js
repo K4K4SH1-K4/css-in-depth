@@ -134,3 +134,35 @@ function aboutCars (){
     let carBrand = "Toyota";
 }
 // carBrand cannot be accessed here
+
+// JavaScript Objects
+// -- Declaring objects
+const person = {
+    firsName: "Ndagha", 
+    lastName:"Smoke",
+    age:5
+};
+// Accessing object properties
+// 1-- objectName.propertyName
+let sampleName = person.firsName;
+
+// 2-- objectName["propertyName"]
+let sampleLast = person.lastName;
+console.log(sampleName + " " + sampleLast);
+
+// Methods
+// -- Perform actions on properties
+const team = {
+    teamName: "Arsenal",
+    players: 11,
+    goal: 120,
+    wins: 12,
+    losses: 4,
+    winRate: function(){
+        let totalGames = this.wins + this.losses;
+        return (this.wins/totalGames)*100;
+    }
+};
+
+// Accessing object methods
+console.log(team.winRate());
